@@ -81,3 +81,4 @@ Excel. [Шаблон](hdd/README_add_files/xls_schedule.template.xlsx). Чере
 
 Предлагаю Вам самостоятельно узнать какие команды бот предлагает Пользователю :)
 Переходите по [ссылке](https://t.me/hramiosif_calendar_bot)
+
