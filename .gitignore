@@ -129,6 +129,7 @@ dmypy.json
 
 #
 0.trash/
+/hdd/schedules/*
 /hdd/schedules/excel/*
 /hdd/schedules/photos/month/*
 /hdd/schedules/photos/week/*

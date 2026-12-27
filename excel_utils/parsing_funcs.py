@@ -92,7 +92,13 @@ def day_name(day):
     day_num = day.split()[0]
     month_num = all_months_in_calendar.index(day.split()[1])
     now = datetime.datetime.now(tz=pytz.timezone("Europe/Moscow"))
-    date_ = datetime.datetime(now.year, int(month_num + 1), int(day_num))
+
+    if now.year == 2026 and int(month_num + 1) == 1:
+        _y = now.year + 1
+    else:
+        _y = now.year
+
+    date_ = datetime.datetime(_y, int(month_num + 1), int(day_num))
     return week_days[date_.isoweekday() - 1]
 
 
